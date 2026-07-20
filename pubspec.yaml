@@ -1,0 +1,43 @@
+name: medicine_re
+description: A medication reminder app for elderly users and people with memory difficulties.
+publish_to: 'none'
+version: 1.1.0+3
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.2
+
+  firebase_core: ^3.3.0
+  cloud_firestore: ^5.2.0
+
+  flutter_tts: ^4.2.5
+
+  intl: ^0.19.0
+  permission_handler: ^11.3.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+
+flutter:
+  uses-material-design: true
+  
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
